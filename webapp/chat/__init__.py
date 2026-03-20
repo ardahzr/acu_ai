@@ -1,1 +1,8 @@
-# This file is intentionally empty to make this directory a Python package.
+"""
+ACU AI Chatbot - Chat Application
+
+This app handles chat functionality, message storage,
+and LLM integration for the ACU chatbot.
+"""
+
+default_app_config = 'chat.apps.ChatConfig'
